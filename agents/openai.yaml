@@ -1,0 +1,4 @@
+interface:
+  display_name: "PISR Stock Checker"
+  short_description: "Check Source Products for stock and delisting"
+  default_prompt: "Use $pisr-stock-checker to inspect my Source Products folder against the supplied store and report out-of-stock and delisted products."
